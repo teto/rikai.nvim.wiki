@@ -8,9 +8,14 @@ Links
 * https://github.com/odrevet/edict_database (dart => a oublier)
 * https://towardsdatascience.com/mecab-usage-and-add-user-dictionary-to-mecab-9ee58966fc6
 
-Tokenizers:
+Tokenizers (identify CLI ones):
 
 - https://github.com/wanasit/kotori (last commit 5 years ago)
 - https://github.com/neubig/kytea  (last commit 5 years ago)
-- mecab
+- mecab https://taku910.github.io/mecab/
 - https://github.com/himkt/konoha (last commit in 2025)
+- https://github.com/google/sentencepiece
+- https://github.com/taishi-i/nagisa
+- sudachi https://github.com/WorksApplications/sudachi.rs
+- https://github.com/mocobeta/janome
+- 
