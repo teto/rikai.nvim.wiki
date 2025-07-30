@@ -1,0 +1,3 @@
+Notes:
+
+Look at `CategoryType`
